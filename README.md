@@ -6,7 +6,7 @@ A minimal viable prototype of a Crypto Investment Module — think "Deserv for c
 
 - **Frontend**: https://crypto-invest-client.vercel.app/
 - **Backend API**: https://crypto-invest-oufe.onrender.com/api/health
-- **Video Demo**: [Link]
+- **Video Demo**: [Watch Video](./video-overview.mp4)
 
 ## Features
 
