@@ -1,6 +1,6 @@
 # Pluggd - Crypto Investment Module
 
-A minimal viable prototype of a Crypto Investment Module — think "Deserv for crypto" with Leo AI integration. Built as a 48-hour coding challenge.
+A minimal viable prototype of a Crypto Investment Module with Leo AI integration.
 
 ## Live Demo
 
