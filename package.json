@@ -1,0 +1,20 @@
+{
+    "name": "crypto-invest-module",
+    "version": "1.0.0",
+    "description": "Crypto Investment Module - Deserv for crypto with Leo AI integration",
+    "private": true,
+    "workspaces": [
+        "client",
+        "server"
+    ],
+    "scripts": {
+        "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+        "dev:client": "npm run dev --workspace=client",
+        "dev:server": "npm run dev --workspace=server",
+        "build": "npm run build --workspaces",
+        "start": "npm run start --workspaces"
+    },
+    "devDependencies": {
+        "concurrently": "^8.2.2"
+    }
+}
