@@ -1,16 +1,13 @@
 "use client";
 
-import { use } from "react";
 import { FundDetailPageEntry } from "@/features/portfolio/components";
 
 interface PortfolioPageProps {
-  params: Promise<{
+  params: {
     slug: string;
-  }>;
+  };
 }
 
 export default function PortfolioPage({ params }: PortfolioPageProps) {
-  const { slug } = use(params);
-
-  return <FundDetailPageEntry slug={slug} />;
+  return <FundDetailPageEntry slug={params.slug} />;
 }
